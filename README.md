@@ -15,6 +15,7 @@ LK-47 1.0 scored **85.6%** over 400 games against Critter 1.6a and placed **7th*
 | LK-47 1.0 | 8 CCRL-rated engines | `8+0.08`, 1 thread, 16 MB Hash, 1,200 games | ~3376 CCRL 40/15 estimate (95% CI 3354 to 3398) |
 | LK-47 1.0 | Critter 1.6a | `3+3`, 1 thread, 64 MB Hash, 400 games | **85.6%** (314W 57D 29L, +310.0 +/- 39.1 Elo) |
 | LK-47 1.0 | CEDR Examination (2026-10-23) | `3+3`, Ryzen 9 6900HX | **7th of 14**, 29.0 / 46 (63.04%, above Critter 1.6a) |
+| LK-47 1.0 | [CEDR Challenger Group E](https://chessengines.blogspot.com/2026/11/ravager-3-wins-challenger-group-e.html) (2026-11-11) | `3+3`, Ryzen 9 6900HX | **18th** (tied 12th on 6.5/11), 59.1% (+4 -2 =5) |
 | LK-47 1.1 | LK-47 1.0 | `8+0.08`, 1 thread, 16 MB Hash, 2,122 games | **+12.12 +/- 8.22 Elo** |
 | LK-47 1.1 | Avalanche 2.1.0 | `60+0.6`, 1 thread, 64 MB Hash, 100 games | **67.5%** (47W 41D 12L) |
 | LK-47 1.1 | Stockfish 19 (full strength) | `8+0.08`, 1 thread, 16 MB Hash, 100 games | **9.5%** (2W 15D 83L, -391.57 +/- 83.10 Elo) |
