@@ -55,10 +55,10 @@ Every search change and network was gated by an SPRT (`nElo [0, 10]`, `alpha = b
 
 ## Building and Usage
 
-Build the AVX2 binary with an embedded network:
+Download the quantised NNUE weights (`lk47-400.bin`) from [Hugging Face](https://huggingface.co/Singaraj/lk-47-nnue) and build the AVX2 binary:
 
 ```bash
-LK47_NET=/path/to/net.bin RUSTFLAGS="-C target-cpu=x86-64-v3" cargo build --release
+LK47_NET=/path/to/lk47-400.bin RUSTFLAGS="-C target-cpu=x86-64-v3" cargo build --release
 ```
 
 Without `LK47_NET`, the engine uses its hand-written evaluation unless `EvalFile` is set over UCI.
